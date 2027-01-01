@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jharkhand-university-of-technology.devtrilochan.in/sitemap.xml
